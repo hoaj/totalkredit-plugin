@@ -1,0 +1,16 @@
+{
+  "name": "totalkredit",
+  "owner": {
+    "name": "hoaj"
+  },
+  "metadata": {
+    "description": "Read Totalkredit's current bond prices and rates (kurser og renter) for paying out and redeeming mortgage loans."
+  },
+  "plugins": [
+    {
+      "name": "totalkredit",
+      "source": "./",
+      "description": "Read Totalkredit's current bond prices and rates (kurser og renter) for paying out and redeeming mortgage loans."
+    }
+  ]
+}
