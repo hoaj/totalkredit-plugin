@@ -2,7 +2,7 @@
 name: totalkredit
 description: Use when the user asks about Totalkredit's current mortgage bond prices and rates (totalkredit.dk, "kurser og renter") - prices and effective rates of fixed-rate loans paid out today, prices, rentetillæg and beregningsrente of variable-rate loans (F-kort), kontantrenter of Tilpasningslån, or the redemption price (indfrielseskurs) of an existing loan by its fondskode. Public data, read-only, no login.
 ---
-<!-- version: 0.2.0 -->
+<!-- version: 0.3.0 -->
 
 # totalkredit
 
